@@ -52,12 +52,40 @@ After these operations `r0:r1` shows results of `$91`. You see that when we summ
 the Carry was also added from previous summation. You can check correctness with your calculator (if it
 supports hexadecimal values).
 
-###
+###Subtraction
 
-- `SUB` - subtracts some register (and Carry) from Accumulator (i.e. `sub r3`);
-- `IAC` - increments accumulator by 1;
-- `DAC` - decrements accumulator by 1;
-- `INC` - increments some register (i.e. `inc r12`);
+As a matter of fact CPU performs this operation via addition and inversion:
+
+- `SUB` - subtracts some register (and Carry) from Accumulator (i.e. `sub r3`)
+
+it is logically the same as:
+
+    result = acc + inversion(reg) + inversion(cy) = acc + (reg^0xF) + (cy^1)
+
+Further the result is processed in the same way as with normal addition, so the `SUB` instruction is
+really a shorthand for sequence of `CMC`, `CMA` and `ADD`.
+
+What is the meaning of Carry after this operation? If you will study it with pencil and paper you will find that:
+
+- Carry is set to 1 if `Acc` was greater than or equal to (reg+cy) - i.e. if there was no "borrow";
+- Carry is set to 0 otherwise (e.g. if we calculate `3 - 5`) - meaning that borrow was generated.
+
+This means that Carry also could be used for subtracting long values digit-by-digit (though it should be inverted after each operation, you'll see).
+
+###Increment and Decrement
+
+As there are no instructions to add or subtract constant (without loading it to register), few shorthand instructions for changing value by 1 exist:
+
+- `IAC` - increments accumulator by 1
+- `DAC` - decrements accumulator by 1
+- `INC` - increments some register (i.e. `inc r12`)
+
+Carry is changed by `IAC` and `DAC` in the same manner as by `ADD` and `SUB`. (however it itself does not affect result so you need not clear it first)
+
+Meanwhile `INC` does not change Carry at all.
+
+###Shifts or Rotations
+
 - `RAL` - shifts (rotates) Accumulator left, moving its highest bit to Carry and Carry itself to lowest bit;
 - `RAR` - shifts (rotates) Accumulator right, also through Carry;
 - `TCC` - "transfer carry and clear" - moves Carry to Accumulator (highest bits of Acc and Carry itself are cleared).
