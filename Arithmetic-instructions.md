@@ -12,7 +12,7 @@ These two are quite straightforward. We can rewrite them in Python in several wa
     #or
     cy ^= 1
     
-    #CMA
+    #CMA:
     acc = 15 - acc
     #or
     acc ^= 0xF
