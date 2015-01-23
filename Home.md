@@ -1,5 +1,19 @@
+We have [Intel 4004 CPU](http://en.wikipedia.org/wiki/Intel_4004) emulator for you here. If you want to get acquainted with this (probably world's first) computer central processor - walk through this tutorial.
+
+Note that there while you can download [standalone version of emulator](https://github.com/CodeAbbey/intel4004-emu) and run it with Python 2 - you also can try an [online version](http://www.codeabbey.com/index/wiki/intel-4004-emulator) - it is also used in this wiki to run provided examples.
+
+So you should start with learning what is included into **Intel 4004** - its Accumulator, Carry flag and 16 registers:
+
 - [Intel 4004 architecture overview](Intel-4004-architecture-overview)
+
+After this you are ready to experiment how basic instructions change values of registers - and how you could see this in emulator:
+
 - [Let's try our first instructions](First-instructions) - just a couple of them!
+
+Further several topics guide you through essential instructions:
+
 - [Assignment instructions](Assignment-instructions) - 7 in total
 - [Arithmetic instructions](Arithmetic-instructions) - 10 in total
-- [Jump instructions](Jump-instructions)
+- [Jump instructions](Jump-instructions) - 4 in total
+
+This manual is in the process of creation so it is being extended by and by. Come back for more!
