@@ -18,7 +18,7 @@ General registers on the other hand are mainly used as a secondary operands with
 
 **Carry** (or `CY`) is the last memory cell in registers block. It keeps a single bit which is mainly used as fifth bit of `Acc` in arithmetic operations. I.e. if we add `10+10` result is greater than `15` (maximum value which could be stored in `4` bits) so the highest bit is stored in the `CY` flag. From there it could be added to next `4-bit` fragment of the value so allowing to operate with large numbers.
 
-###Other Storages
+###Special registers
 
 In the right part of the picture we have outlined three special memory cells. They could not be used in
 general operations and serve a single purpose each.
