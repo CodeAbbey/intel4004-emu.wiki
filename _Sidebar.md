@@ -1,1 +1,1 @@
-[Home](.)
+[Home](https://github.com/CodeAbbey/intel4004-emu/wiki)
