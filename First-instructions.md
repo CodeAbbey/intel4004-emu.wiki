@@ -28,3 +28,5 @@ controls on the right. For now their sense is as following:
 - **output** will (after execution) show the results - the same 16 registers.
 
 After running the program you should notice that **output** shows the value for `r2` changed to `5`. Really it is what we have expected of our first program.
+
+[Next: Learn about other Assignment Instructions](Assignment-instructions)
