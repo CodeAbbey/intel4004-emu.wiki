@@ -1,2 +1,5 @@
 - [Intel 4004 architecture overview](Intel-4004-architecture-overview)
-- Let's try our first instructions
+- [Let's try our first instructions](First-instructions)
+- More basic instructions
+- Arithmetic instructions
+- Jump instructions
