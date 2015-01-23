@@ -1,1 +1,1 @@
-[Home](https://github.com/CodeAbbey/intel4004-emu/wiki)
+**[HOME](https://github.com/CodeAbbey/intel4004-emu/wiki)**
