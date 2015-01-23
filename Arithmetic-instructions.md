@@ -106,3 +106,5 @@ There is also a special instruction which is somewhat related to shifts:
 - `TCC` - "transfer carry and clear" - moves Carry to Accumulator (while highest bits of Acc and Carry itself are cleared to zeroes)
 
 It could be used in Addition operations, especially in increment of long value.
+
+[Next: If and GoTo - or Jump instructions](Jump instructions)
