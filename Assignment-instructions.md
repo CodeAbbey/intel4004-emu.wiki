@@ -21,4 +21,4 @@ Exchange instruction also changes value of Accumulator but we list it in other s
 Note that there is no way to simply copy value of Accumulator to Register (without modifying Acc).
 
 About the `FIM` instruction note that it does not use Accumulator. Also note that we use form `$57` to
-represent hexadecimal value so it is visually easy to split it into two half-bytes. That said you should see the example above simply loads `5` to `r4` and also `7` to `r5` ([see demo](http://www.codeabbey.com/index/wiki/intel-4004-emulator#ZmltIHIwICQzMQpmaW0gcjIgJDQxCmZpbSByNCAkNTkKZmltIHI2ICQyNgpmaW0gcjEyICRmYQpmaW0gcjE0ICRjZQ__)).
+represent hexadecimal value so it is visually easy to split it into two half-bytes. That said you should see the example above simply loads `5` to `r4` and also `7` to `r5` ([see demo](http://www.codeabbey.com/index/wiki/intel-4004-emulator#ZmltIHIwICQzMQpmaW0gcjIgJDQxCmZpbSByNCAkNTkKZmltIHI2ICQyNgpmaW0gcjEyIDI1MApmaW0gcjE0IDIwNg__)).
