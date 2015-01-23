@@ -86,6 +86,8 @@ Carry is changed by `IAC` and `DAC` in the same manner as by `ADD` and `SUB`. (h
 
 Meanwhile `INC` does not change Carry at all.
 
+Note there is `ISZ` - a special version of increment for register, which is discussed in article about jumps (because it also is a jump instruction).
+
 ###Shifts or Rotations
 
 These operations are bitwise shifts. The only tricky moment is that Carry is involved along with Accumulator. See the following diagram:
