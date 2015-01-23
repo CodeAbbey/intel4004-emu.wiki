@@ -52,3 +52,39 @@ Consider an example of summation `4+3+2+1` in a loop:
     xch r0
     jcn c1 one_more ; and jump if there was no borrow
 
+**Special form of Conditional Jump** is represented by `ISZ` (increment and skip if zero) instruction which is also a special form of increment on register:
+
+- `ISZ` increment register and jump to target address if register does not become zero
+
+This instruction may be helpful in creating loops running for given amount of iterations (like `for-loop`).
+
+###Subroutine jumps
+
+There are two instructions providing functionality of subroutines - i.e. pieces of code where you can jump and after doing something return back to instruction following the initial jump:
+
+- `JMS` - jump to subroutine - works as `JUN` but return address (i.e. of the next instruction) is pushed into stack of processor
+- `BBL` - "branch back and load" - pops the address from stack and jumps to it - so it is a return from subroutine; it additionally loads supplied value to accumulator (e.g. `bbl 7`) which may serve as an
+error code etc
+
+Here is a simple example:
+
+    ldm 0
+    xch r0
+    
+    jms add_three
+    jms add_three
+    jms add_three
+    jun finish
+    
+    add_three:
+    ld r0
+    iac
+    iac
+    iac
+    xch r0
+    bbl 0
+    
+    finish:
+    nop
+
+[Running this example](http://www.codeabbey.com/index/wiki/intel-4004-emulator#bGRtIDAKeGNoIHIwCgpqbXMgYWRkX3RocmVlCmptcyBhZGRfdGhyZWUKam1zIGFkZF90aHJlZQpqdW4gZmluaXNoCgphZGRfdGhyZWU6CmxkIHIwCmlhYwppYWMKaWFjCnhjaCByMApiYmwgMAoKZmluaXNoOgpub3AK) you will see that `r0` is changed to `9` because `add_three` subroutine is called thrice.
