@@ -1,5 +1,5 @@
 - [Intel 4004 architecture overview](Intel-4004-architecture-overview)
-- [Let's try our first instructions](First-instructions)
-- [Assignment instructions](Assignment-instructions)
-- [Arithmetic instructions](Arithmetic-instructions)
-- Jump instructions
+- [Let's try our first instructions](First-instructions) - just a couple of them!
+- [Assignment instructions](Assignment-instructions) - 7 in total
+- [Arithmetic instructions](Arithmetic-instructions) - 10 in total
+- [Jump instructions](Jump-instructions)
