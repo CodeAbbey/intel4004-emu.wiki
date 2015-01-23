@@ -60,7 +60,9 @@ As a matter of fact CPU performs this operation via addition and inversion:
 
 it is logically the same as:
 
-    result = acc + inversion(reg) + inversion(cy) = acc + (reg^0xF) + (cy^1)
+    result = acc + inversion(reg) + inversion(cy)
+    #or
+    result = acc + (reg^0xF) + (cy^1)
 
 Further the result is processed in the same way as with normal addition, so the `SUB` instruction is
 really a shorthand for sequence of `CMC`, `CMA` and `ADD`.
@@ -86,10 +88,21 @@ Meanwhile `INC` does not change Carry at all.
 
 ###Shifts or Rotations
 
-- `RAL` - shifts (rotates) Accumulator left, moving its highest bit to Carry and Carry itself to lowest bit;
-- `RAR` - shifts (rotates) Accumulator right, also through Carry;
-- `TCC` - "transfer carry and clear" - moves Carry to Accumulator (highest bits of Acc and Carry itself are cleared).
+These operations are bitwise shifts. The only tricky moment is that Carry is involved along with Accumulator. See the following diagram:
 
-Addition raises Carry flag if the result is greater than `15`. Increment on accumulator affects Carry in the same way (though `INC` does not change Carry at all).
+    a3 - a2 - a1 - a0
+    |               |
+    \----- cy ------/
 
-Subtraction is, really just the form of Addition, but with second operand inverted. This lead to somewhat bewildering behavior - Carry flag is set to 1 after subtraction if the first operand (Accumulator) was greater or equal to second (register) - i.e. no "borrow" occurred. This could be used both for subtraction of long values and for comparing numbers between them.
+Bits of Accumulator (`4` at all) are linked into loop (or necklace) with Carry. So when they are rotated left or right one of the bits is moved to Carry, while previous value of Carry itself is copied to Accumulator.
+
+- `RAL` - shifts (rotates) Accumulator left, moving its highest bit to Carry and previous value of Carry itself to the lowest bit of Accumulator
+- `RAR` - shifts (rotates) Accumulator right, moving its lowest bit to Carry and previous value of Carry to the highest bit of Accumulator
+
+[See this example](http://www.codeabbey.com/index/wiki/intel-4004-emulator#bGRtIDYKcmFsCnhjaCByMAoKbGRtIDgKcmFyCnhjaCByMQoKbGRtIDcKcmFyCnJhcgp4Y2ggcjIK) to understand these operations better.
+
+There is also a special instruction which is somewhat related to shifts:
+
+- `TCC` - "transfer carry and clear" - moves Carry to Accumulator (while highest bits of Acc and Carry itself are cleared to zeroes)
+
+It could be used in Addition operations, especially in increment of long value.
