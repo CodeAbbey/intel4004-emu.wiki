@@ -38,3 +38,7 @@ These instructions work in online emulator also, though you should provide some 
 came to idea that it could be used to build Caesar's Cipher machine :)
 
 There are also [other examples](https://github.com/CodeAbbey/intel4004-emu/tree/master/examples) provided with sources. Of them `toupper.asm` converts the line from the console into uppercase while `strrev.asm` shows how to print the line in reverse (storing it temporarily in the external memory).
+
+---
+
+[**Next:** Running Console Emulator](Running-console-emulator)
