@@ -3,7 +3,13 @@
 [architecture](Intel-4004-architecture-overview)  
 [first program](First-instructions)
 
-[assignment instructions](Assignment-instructions)
+[assignment](Assignment-instructions)  
+[arithmetics](Arithmetic-instructions)  
+[branching](Jump-instructions)  
+[work with RAM](Memory-related-instructions)  
+[extensions](Extensions-and-Limitations)
+
+---
 
 [console emulator](Running-console-emulator)  
 [online emulator](Using-online-emulator)
