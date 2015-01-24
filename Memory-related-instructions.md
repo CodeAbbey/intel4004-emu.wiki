@@ -19,3 +19,7 @@ Each memory cell is `4-bits` large and we can address `256` of them.
 - `SBM` subtracts memory cell from accumulator (similar to `SUB`)
 
 Arithmetic instructions `ADM` and `SBM` treat the Carry flag in exactly the same way as `ADD` and `SUB`.
+
+---
+
+[**Next:** Debugging and working with Console - read about emulator's special features](Extensions-and-Limitations)
