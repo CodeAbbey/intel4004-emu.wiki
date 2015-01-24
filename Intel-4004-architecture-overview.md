@@ -27,4 +27,6 @@ general operations and serve a single purpose each.
 - code pointer (or instruction pointer) points to code memory so that CPU knows which instruction should be fetched next; after execution of almost any instruction this pointer is automatically advanced - however various "jump" instructions may change its value arbitrarily; it has size of `12` bits so up to `4096` code cells could be addressed (each instruction takes either 1 or 2 cells);
 - return stack saves copies of code pointer for returning from subroutines (we'll see how it works later).
 
+---
+
 [Next: Let's try to run some instructions](First-instructions)
