@@ -19,5 +19,12 @@ Further several topics guide you through essential instructions:
 - [Assignment instructions](Assignment-instructions) - 7 in total
 - [Arithmetic instructions](Arithmetic-instructions) - 10 in total
 - [Jump instructions](Jump-instructions) - 4 in total
+- [Memory-related instructions](Memory-related-instructions) - 5 in total
+
+After learning these instructions (about three times more than Brainf**k language offers) - you will know almost everything necessary to play. However there are few more pages important to our emulator:
+
+- Extensions and Limitations - learn how to read and write console, dump registers and memory
+- Running Console Emulator - few things about providing input data and parameters
+- Working with Online Emulator - the same about online version
 
 This manual is in the process of creation so it is being extended by and by. Come back for more!
