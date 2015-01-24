@@ -88,3 +88,7 @@ Here is a simple example:
     nop
 
 [Running this example](http://www.codeabbey.com/index/wiki/intel-4004-emulator#bGRtIDAKeGNoIHIwCgpqbXMgYWRkX3RocmVlCmptcyBhZGRfdGhyZWUKam1zIGFkZF90aHJlZQpqdW4gZmluaXNoCgphZGRfdGhyZWU6CmxkIHIwCmlhYwppYWMKaWFjCnhjaCByMApiYmwgMAoKZmluaXNoOgpub3AK) you will see that `r0` is changed to `9` because `add_three` subroutine is called thrice.
+
+---
+
+[Next: Working with RAM - Memory-related instructions](Memory-related-instructions)
