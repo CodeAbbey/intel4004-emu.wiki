@@ -28,3 +28,7 @@ may try, for example, run this:
 
 Here the second line should be typed in by you after starting the program - and the third is printed by
 the program in response.
+
+---
+
+[**Next:** Using Online Emulator](Using-online-emulator)
