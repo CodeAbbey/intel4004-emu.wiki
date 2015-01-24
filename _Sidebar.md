@@ -1,3 +1,9 @@
-**[HOME](https://github.com/CodeAbbey/intel4004-emu/wiki)**  
-[console emulator](https://github.com/CodeAbbey/intel4004-emu)  
-[online emulator](http://www.codeabbey.com/index/wiki/intel-4004-emulator)
+**[HOME](https://github.com/CodeAbbey/intel4004-emu/wiki)**
+
+[architecture](Intel-4004-architecture-overview)  
+[first program](First-instructions)
+
+[assignment instructions](Assignment-instructions)
+
+[console emulator](Running-console-emulator)  
+[online emulator](Using-online-emulator)
