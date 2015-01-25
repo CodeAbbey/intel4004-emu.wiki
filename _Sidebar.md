@@ -9,6 +9,8 @@
 [work with RAM](Memory-related-instructions)  
 [extensions](Extensions-and-Limitations)
 
+[documentation](Documentation)
+
 ---
 
 [console emulator](Running-console-emulator)  
