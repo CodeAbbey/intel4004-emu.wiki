@@ -21,7 +21,7 @@ Let us see how this may work:
     fin r2             ; load byte from code pointed by r0:r1 into r2:r3
     jms $3e0           ; print a character
 
-[Run this in emulator](http://www.codeabbey.com/index/wiki/intel-4004-emulator#anVuIHN0YXJ0Cgpzb21ldGhpbmc6CmRiICQ0MQoKc3RhcnQ6CmZpbSByMCBzb21ldGhpbmcKZmluIHIyCmptcyAkM2UwCg__) to see letter `A` printed (ASCII code is $41) as a result.
+[Run this in emulator](http://www.codeabbey.com/index/wiki/intel-4004-emulator#anVuIHN0YXJ0Cgpzb21ldGhpbmc6CmRiICQ0MQoKc3RhcnQ6CmZpbSByMCBzb21ldGhpbmcKZmluIHIyCmptcyAkM2UwCg__) to see letter `A` printed (ASCII code is $41) as a result (don't forget to clear input before running).
 
 **How this works?**
 
