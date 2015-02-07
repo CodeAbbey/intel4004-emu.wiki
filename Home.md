@@ -20,6 +20,7 @@ Further several topics guide you through essential instructions:
 - [Arithmetic instructions](Arithmetic-instructions) - 10 in total
 - [Jump instructions](Jump-instructions) - 4 in total
 - [Memory-related instructions](Memory-related-instructions) - 5 in total
+- [Special instructions](Special-instructions) - 3 in total
 
 After learning these instructions (about three times more than Brainf**k language offers) - you will know almost everything necessary to play. However there are few more pages important to our emulator:
 
