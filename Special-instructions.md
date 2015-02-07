@@ -32,6 +32,11 @@ We load the address of label `something` (which is `2`) into the pair `r0:r1` wi
 and then execute `fin` which fetches the byte from code and places it where we want it (into `r2:r3`).
 So now we call magic print character subroutine and see `A` at console.
 
+The `DB` directive could be followed by decimal or hexadecimal values - each meaning a separate byte, or
+character strings (in single quotes) - and any mix of them, for example:
+
+    hw_str: db 'Hello, World!' 13 $a 0   ; zero-terminated sequence of bytes with line-end characters
+
 Note that usually we place our data at beginning of the program (and jump over it) for several reasons:
 
 - we do not want CPU to try to execute them as code if they are placed after some meaningful instructions;
