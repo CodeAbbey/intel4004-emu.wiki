@@ -7,7 +7,7 @@
 [arithmetics](Arithmetic-instructions)  
 [branching](Jump-instructions)  
 [work with RAM](Memory-related-instructions)  
-[specia](Special-instructions)
+[special](Special-instructions)  
 [extensions](Extensions-and-Limitations)
 
 [documentation](Documentation)
