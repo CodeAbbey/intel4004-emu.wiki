@@ -60,19 +60,19 @@ As a matter of fact CPU performs this operation via addition and inversion:
 
 it is logically the same as:
 
-    result = acc + inversion(reg) + inversion(cy)
+    result = acc + inversion(reg) + cy
     #or
-    result = acc + (reg^0xF) + (cy^1)
+    result = acc + (reg^0xF) + cy
 
 Further the result is processed in the same way as with normal addition, so the `SUB` instruction is
-really a shorthand for sequence of `CMC`, `CMA` and `ADD`.
+really a shorthand for sequence of `CMA` and `ADD`. Note that Carry should be set before this operation.
 
 What is the meaning of Carry after this operation? If you will study it with pencil and paper you will find that:
 
-- Carry is set to 1 if `Acc` was greater than or equal to (reg+cy) - i.e. if there was no "borrow";
+- Carry is set to 1 if `Acc` was greater than or equal to reg - i.e. if there was no "borrow";
 - Carry is set to 0 otherwise (e.g. if we calculate `3 - 5`) - meaning that borrow was generated.
 
-This means that Carry also could be used for subtracting long values digit-by-digit (though it should be inverted after each operation, you'll see).
+This means that Carry could be used for subtracting long values digit-by-digit. We start subtracting lowest digits and if borrow was generated, Carry is 0 instead of 1 and hence the next-higher digit is automatically decremented by 1 during the next subtraction.
 
 ###Increment and Decrement
 
