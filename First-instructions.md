@@ -2,7 +2,7 @@ Now we learned a bit [about i4004 architecture](Intel-4004-architecture-overview
 
 We will use simple **online emulator** for our experiments. You can also download its offline version (which could be run with Python).
 
-###Load value and Exchange
+### Load value and Exchange
 
 Consider the following program:
 
