@@ -1,19 +1,19 @@
 We already have seen `LDM` and `XCH` instructions. Besides them there are few others used to assign and move values between different registers. Let us summarize:
 
-###Loading into Accumulator
+### Loading into Accumulator
 
 - `LDM` - loads this value into Accumulator (i.e. `ldm 11`)
 - `LD` - loads (copies) value of this register into Accumulator (i.e. `ld r3`)
 
 Exchange instruction also changes value of Accumulator but we list it in other section.
 
-###Loading into Carry
+### Loading into Carry
 
 - `CLC` - clears Carry flag (sets it to `0`)
 - `STC` - sets Carry flag (raises it to `1`)
 - `CLB` - clears both Carry and Accumulator
 
-###Loading into Registers
+### Loading into Registers
 
 - `XCH` - exchanges values between Accumulator and register (i.e. `xch r8`)
 - `FIM` - loads `8-bit` value into pair of registers (i.e. `fim r4 $57`)
