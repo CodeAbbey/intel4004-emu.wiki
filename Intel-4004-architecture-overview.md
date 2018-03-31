@@ -7,7 +7,7 @@ In its core the Intel 4004 processor contains few amount of memory cells, which 
 You may see them in the left of the picture.
 
 These are `4-bit` memory cells inside the processor. CPU may operate on them even if it have no other
-memory (e.g. external RAM). As you see, there are `16` (registers) of them in two groups:
+memory (e.g. external RAM). As you see, there are `16` (registers) of them in two groups and `1` accumulator :
 
 - sixteen **general** (or index) registers marked from `R0` to `R15` - they are identical to each other;
 - single **accumulator** which is more "powerful" than remaining ones.
