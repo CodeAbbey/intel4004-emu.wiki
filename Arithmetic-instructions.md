@@ -111,4 +111,4 @@ It could be used in Addition operations, especially in increment of long value.
 
 ---
 
-[**Next:** If and GoTo - or Jump instructions](Jump instructions)
+[**Next:** If and GoTo - or Jump instructions](Jump-instructions)
