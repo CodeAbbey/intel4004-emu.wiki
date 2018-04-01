@@ -22,4 +22,4 @@ Arithmetic instructions `ADM` and `SBM` treat the Carry flag in exactly the same
 
 ---
 
-[**Next:** Debugging and working with Console - read about emulator's special features](Extensions-and-Limitations)
+[**Next:** Special Instructions ](Special-instructions)
