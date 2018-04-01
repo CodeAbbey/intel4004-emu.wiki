@@ -67,3 +67,6 @@ You see, after this Accumulator gets the lower **decimal** digit (3) and Carry i
 added to next digit.
 
 The second could be used in the similar manner for subtraction. I hope to add comprehensive example later.
+---
+
+[**Next:** Debugging and working with Console - read about emulator's special features](Extensions-and-Limitations)
