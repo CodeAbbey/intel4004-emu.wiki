@@ -8,8 +8,8 @@ On the other hand to make emulator more useful it allows to extend it with custo
 
 You can insert these instructions everywhere in your code for debugging purpose. However, they work only in console version of emulator, they are not supported in online version.
 
-- `JMS $3FD` - prints out all memory (8 lines of 32 memory cells)
-- `JMS $3FE` - prints out first 64 cells of memory (4 lines of 32 cells)
+- `JMS $3FE` - prints out all memory (8 lines of 32 memory cells)
+- `JMS $3FD` - prints out first 64 cells of memory (4 lines of 16 cells)
 - `JMS $3FF` - prints out all registers, accumulator and carry flag
 
 So for example if you run the test program from examples, you will get the output shown below:
