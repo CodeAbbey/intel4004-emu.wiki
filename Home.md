@@ -2,7 +2,7 @@
 
 We have [Intel 4004 CPU](http://en.wikipedia.org/wiki/Intel_4004) emulator for you here. If you want to get acquainted with this (probably world's first) computer central processor - walk through this tutorial.
 
-Note that there while you can download [standalone version of emulator](https://github.com/CodeAbbey/intel4004-emu) and run it with Python 2 - you also can try an [online version](http://www.codeabbey.com/index/wiki/intel-4004-emulator) - it is also used in this wiki to run provided examples. There is also [great site](http://e4004.szyc.org/) dedicated to this CPU with assembler and emulator in javascript.
+Note that there while you can download [standalone version of emulator](https://github.com/CodeAbbey/intel4004-emu) and run it with Python - you also can try an [online version](http://www.codeabbey.com/index/wiki/intel-4004-emulator) - it is also used in this wiki to run provided examples. There is also [great site](http://e4004.szyc.org/) dedicated to this CPU with assembler and emulator in javascript.
 
 ###How to start
 
